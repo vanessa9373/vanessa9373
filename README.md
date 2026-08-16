@@ -81,6 +81,6 @@ B.S. Computer Science (WGU)
 
 <div align="center">
 
-**Open to SA/SE and Cloud Engineer opportunities** &nbsp;·&nbsp; [jenellavan.com](https://jenellavan.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vanessajen)
+**Open to SA/SE and Cloud Engineer opportunities** &nbsp;·&nbsp;  &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vanessajen)
 
 </div>
