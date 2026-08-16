@@ -6,7 +6,6 @@
 
 Designing scalable, secure, and customer-focused cloud solutions that solve real business problems.
 
-[![Website](https://img.shields.io/badge/jenellavan.com-0a0a0a?style=flat&logoColor=white)](https://jenellavan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vanessajen-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanessajen)
 [![AWS SAA-C03](https://img.shields.io/badge/AWS_SAA--C03-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://jenellavan.com)
 [![AWS CCP](https://img.shields.io/badge/AWS_CCP-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://jenellavan.com)
