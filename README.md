@@ -7,10 +7,10 @@
 Designing scalable, secure, and customer-focused cloud solutions that solve real business problems.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vanessajen-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanessajen)
-[![AWS SAA-C03](https://img.shields.io/badge/AWS_SAA--C03-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://jenellavan.com)
-[![AWS CCP](https://img.shields.io/badge/AWS_CCP-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://jenellavan.com)
-[![ITIL 4](https://img.shields.io/badge/ITIL_4-Foundation-6B21A8?style=flat&logoColor=white)](https://jenellavan.com)
-[![Linux Essentials](https://img.shields.io/badge/LPI-Linux_Essentials-FCC624?style=flat&logo=linux&logoColor=black)](https://jenellavan.com)
+[![AWS SAA-C03](https://img.shields.io/badge/AWS_SAA--C03-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://github.com/vanessa9373/portfolio#certifications)
+[![AWS CCP](https://img.shields.io/badge/AWS_CCP-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://github.com/vanessa9373/portfolio#certifications)
+[![ITIL 4](https://img.shields.io/badge/ITIL_4-Foundation-6B21A8?style=flat&logoColor=white)](https://github.com/vanessa9373/portfolio#certifications)
+[![Linux Essentials](https://img.shields.io/badge/LPI-Linux_Essentials-FCC624?style=flat&logo=linux&logoColor=black)](https://github.com/vanessa9373/portfolio#certifications)
 
 </div>
 
@@ -44,15 +44,15 @@ B.S. Computer Science (WGU)
 
 | Project | What it demonstrates | Stack |
 |---------|---------------------|-------|
-| [**ha-wordpress-terraform**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/ha-wordpress-terraform) | EC2 ASG + RDS Multi-AZ failover + CloudFront + WAF. RTO < 15 min | Terraform · EC2 · RDS · CloudFront · WAF |
-| [**multi-account-landing-zone**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/multi-account-landing-zone) | AWS Organizations: 8 SCPs + GuardDuty org-wide + centralized CloudTrail | Organizations · SCPs · GuardDuty · Terraform |
-| [**eks-online-boutique**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/eks-online-boutique) | 11 microservices on EKS 1.28 with ArgoCD GitOps + Trivy CVE scanning + Karpenter | EKS · ArgoCD · Karpenter · Trivy · Helm |
-| [**event-driven-orders**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/event-driven-orders) | Serverless order pipeline with two-layer idempotency (SQS FIFO + DynamoDB). $2.32/mo | Lambda · SQS FIFO · DynamoDB · Terraform |
-| [**nexashop-ecommerce**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/nexashop-ecommerce) | Polyglot persistence: DynamoDB + Aurora + ElastiCache Redis. $297/mo vs $1,800 on-prem | DynamoDB · Aurora · ElastiCache · SQS |
-| [**serverless-task-api**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/serverless-task-api) | Full CRUD REST API — Lambda + API Gateway + DynamoDB + Cognito JWT auth | Lambda · API Gateway · DynamoDB · Cognito |
-| [**aws-apac-forage**](https://github.com/vanessa9373/my-porfolio-projects/tree/main/aws-apac-forage) | Full SA pre-sales simulation — proposal + TCO analysis + ADR for APAC retail client | Elastic Beanstalk · RDS · CloudFront · SA Design |
+| [**ha-wordpress-terraform**](https://github.com/vanessa9373/portfolio/tree/main/ha-wordpress-terraform) | EC2 ASG + RDS Multi-AZ failover + CloudFront + WAF. RTO < 15 min | Terraform · EC2 · RDS · CloudFront · WAF |
+| [**multi-account-landing-zone**](https://github.com/vanessa9373/portfolio/tree/main/multi-account-landing-zone) | AWS Organizations: 8 SCPs + GuardDuty org-wide + centralized CloudTrail | Organizations · SCPs · GuardDuty · Terraform |
+| [**eks-online-boutique**](https://github.com/vanessa9373/portfolio/tree/main/eks-online-boutique) | 11 microservices on EKS 1.28 with ArgoCD GitOps + Trivy CVE scanning + Karpenter | EKS · ArgoCD · Karpenter · Trivy · Helm |
+| [**event-driven-orders**](https://github.com/vanessa9373/portfolio/tree/main/event-driven-orders) | Serverless order pipeline with two-layer idempotency (SQS FIFO + DynamoDB). $2.32/mo | Lambda · SQS FIFO · DynamoDB · Terraform |
+| [**nexashop-ecommerce**](https://github.com/vanessa9373/portfolio/tree/main/nexashop-ecommerce) | Polyglot persistence: DynamoDB + Aurora + ElastiCache Redis. $297/mo vs $1,800 on-prem | DynamoDB · Aurora · ElastiCache · SQS |
+| [**serverless-task-api**](https://github.com/vanessa9373/portfolio/tree/main/serverless-task-api) | Full CRUD REST API — Lambda + API Gateway + DynamoDB + Cognito JWT auth | Lambda · API Gateway · DynamoDB · Cognito |
+| [**aws-apac-forage**](https://github.com/vanessa9373/portfolio/tree/main/aws-apac-forage) | Full SA pre-sales simulation — proposal + TCO analysis + ADR for APAC retail client | Elastic Beanstalk · RDS · CloudFront · SA Design |
 
-→ [All projects + architecture docs](https://github.com/vanessa9373/my-porfolio-projects)
+→ [All projects + architecture docs](https://github.com/vanessa9373/portfolio)
 
 ---
 
@@ -80,6 +80,6 @@ B.S. Computer Science (WGU)
 
 <div align="center">
 
-**Open to SA/SE and Cloud Engineer opportunities** &nbsp;·&nbsp;  &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vanessajen)
+**Open to SA/SE and Cloud Engineer opportunities** &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vanessajen)
 
 </div>
