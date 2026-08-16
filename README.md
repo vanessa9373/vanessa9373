@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jenella Awo
+# Vanessa Awo
 
 ### Solutions Architect &nbsp;·&nbsp; Solutions Engineer
 
