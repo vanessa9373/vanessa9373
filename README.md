@@ -21,7 +21,7 @@ Designing scalable, secure, and customer-focused cloud solutions that solve real
 
 I design and build production-grade cloud infrastructure on AWS — high-availability architectures, event-driven systems, multi-account governance frameworks, and containerized workloads. Five years in high-stakes, client-facing roles sharpened the judgment to match technical depth with business reality.
 
-B.S. Computer Science (WGU) · AWS re/Start (Per Scholas Seattle).
+B.S. Computer Science (WGU) 
 
 ---
 
