@@ -2,84 +2,93 @@
 
 # Vanessa Awo
 
-### Solutions Architect &nbsp;·&nbsp; Solutions Engineer
+### Solutions Architect · Cloud Consultant · AWS AI Strategist · Forward Deployed Engineering
 
-Designing scalable, secure, and customer-focused cloud solutions that solve real business problems.
+**Turning complex business challenges into secure, scalable and intelligent technology solutions.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vanessajen-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vanessajen)
-[![AWS SAA-C03](https://img.shields.io/badge/AWS_SAA--C03-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://github.com/vanessa9373/portfolio#certifications)
-[![AWS CCP](https://img.shields.io/badge/AWS_CCP-Certified-FF9900?style=flat&logo=amazonaws&logoColor=white)](https://github.com/vanessa9373/portfolio#certifications)
-[![ITIL 4](https://img.shields.io/badge/ITIL_4-Foundation-6B21A8?style=flat&logoColor=white)](https://github.com/vanessa9373/portfolio#certifications)
-[![Linux Essentials](https://img.shields.io/badge/LPI-Linux_Essentials-FCC624?style=flat&logo=linux&logoColor=black)](https://github.com/vanessa9373/portfolio#certifications)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dvasolutionarchitect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvasolutionarchitect)
+[![Email](https://img.shields.io/badge/Email-cloudsolutions2026%40gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cloudsolutions2026@gmail.com)
+[![AWS SAA](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-6D28D9?style=for-the-badge&logo=amazonwebservices&logoColor=white)](#-certifications--education)
+[![AWS CCP](https://img.shields.io/badge/AWS-Cloud_Practitioner-8B5CF6?style=for-the-badge&logo=amazonwebservices&logoColor=white)](#-certifications--education)
 
 </div>
 
 ---
 
-## About
+I bridge business strategy and technology execution through enterprise cloud architecture, infrastructure modernization, AI solution design and customer-focused engineering. My approach combines strategic consulting, architectural decision-making and hands-on technical implementation to deliver measurable business outcomes.
 
-I design and build production-grade cloud infrastructure on AWS — high-availability architectures, event-driven systems, multi-account governance frameworks, and containerized workloads. Five years in high-stakes, client-facing roles sharpened the judgment to match technical depth with business reality.
+Currently **Solutions Architect at SiriusPoint**. Previously **Senior DevOps / SRE Engineer** and **DevOps Engineer** at **Bright Health**. DevOps and SRE are the engineering foundation under my architecture and consulting work.
 
-B.S. Computer Science (WGU) 
+## 🟣 Practice areas
 
----
+| | Practice | What I do |
+|---|---|---|
+| 01 | **Solutions Architecture** | Discovery to implementation-ready designs: requirements, Well-Architected reviews, reference architectures, trade-off analysis |
+| 02 | **Cloud Consulting** | Assessment, migration (7Rs), multi-account governance, FinOps and cost optimization |
+| 03 | **AI Strategy & Solutions** | AWS generative AI strategy and architecture: RAG, guardrails, evaluation, AI governance |
+| 04 | **Forward Deployed Engineering** | Customer-embedded delivery: prototyping on real data, integrations and working solutions |
 
-## Technical Focus
+**How I work:** Strategize → Architect → Build → Deliver
 
-| Domain | Technologies |
+## 📈 Documented outcomes
+
+Quoted from my resume, with their original attribution.
+
+| Result | What it was | Where |
+|---|---|---|
+| **28%** | Reduction in infrastructure costs, contributed through the assessment of 40+ on-premises workloads | SiriusPoint · Solutions Architect |
+| **99.5% → 99.95%** | Availability increase, contributed by designing a multi-AZ architecture and recommending automated failover | SiriusPoint · Solutions Architect |
+| **~30%** | Shorter design approval time through architecture diagrams, solution documents and recommendations | SiriusPoint · Solutions Architect |
+| **40+** | On-premises workloads assessed, with rehost/refactor paths, dependencies, risks and cost impact | SiriusPoint · Solutions Architect |
+| **~40%** | Reduction in mean time to detect, with Prometheus, Grafana and CloudWatch monitoring | Bright Health · Sr. DevOps / SRE |
+| **Days → hours** | Release lead time, with CI/CD pipelines automating builds, testing and deployments | Bright Health · Sr. DevOps / SRE |
+
+## 💼 Experience
+
+| Role | Company | Dates |
+|---|---|---|
+| Solutions Architect | SiriusPoint (insurance & financial services) | Oct 2023 – Present |
+| Senior DevOps / SRE Engineer | Bright Health (healthcare) | Oct 2021 – Oct 2023 |
+| DevOps Engineer | Bright Health (healthcare) | Sep 2019 – Oct 2021 |
+
+## 🧭 Portfolio
+
+| | |
 |---|---|
-| **Cloud** | Amazon Web Services (primary) |
-| **Infrastructure as Code** | Terraform · CloudFormation |
-| **Containers & Orchestration** | Kubernetes · Amazon EKS · Docker · Helm · ArgoCD · Karpenter |
-| **CI/CD & DevOps** | GitHub Actions (OIDC) · GitOps · ArgoCD |
-| **Security** | IAM least-privilege · SCPs · GuardDuty · WAF · Trivy · KMS |
-| **Networking** | Amazon VPC · Route 53 · CloudFront · ALB · Transit Gateway |
-| **Observability** | CloudWatch · Prometheus · Grafana · AWS X-Ray |
-| **Serverless** | Lambda · API Gateway · SQS FIFO · SNS · DynamoDB |
-| **Languages** | Python · HCL (Terraform) · Bash · YAML |
+| 🏛️ **Architecture case studies** | 10 case studies from SiriusPoint and Bright Health: cloud migration, multi-account governance, high availability, Kubernetes modernization, CI/CD, observability, HIPAA security, disaster recovery |
+| 🤖 **AI & FDE solution designs** | 20 designs (enterprise RAG, document intelligence, claims triage, AI gateway, fraud monitoring and more), labeled as independent demonstrations or proposed designs |
+| 🧪 **Engineering Lab** | Runnable demos: RAG retrieval with evaluation, tool-using agent with guardrails, claims triage REST API, AI gateway, SQL playground, availability and TCO calculators |
+| 📄 **Consulting deliverables** | 15 sample templates: discovery questionnaire, architecture design document, ADRs, migration assessment, SOW, risk register, business case |
 
----
+**Featured repositories**
 
-## Featured Projects
+- [**cloud-ai-architecture-portfolio**](https://github.com/vanessa9373/cloud-ai-architecture-portfolio): AWS architecture projects with Terraform, CI/CD and Kubernetes
+- [**stylefind-visual-search**](https://github.com/vanessa9373/stylefind-visual-search): visual product search API (locally tested prototype)
+- [**aws-serverless-order-processing**](https://github.com/vanessa9373/aws-serverless-order-processing): idempotent serverless order pipeline (deployment-ready, not deployed)
 
-| Project | What it demonstrates | Stack |
-|---------|---------------------|-------|
-| [**ha-wordpress-terraform**](https://github.com/vanessa9373/portfolio/tree/main/ha-wordpress-terraform) | EC2 ASG + RDS Multi-AZ failover + CloudFront + WAF. RTO < 15 min | Terraform · EC2 · RDS · CloudFront · WAF |
-| [**multi-account-landing-zone**](https://github.com/vanessa9373/portfolio/tree/main/multi-account-landing-zone) | AWS Organizations: 8 SCPs + GuardDuty org-wide + centralized CloudTrail | Organizations · SCPs · GuardDuty · Terraform |
-| [**eks-online-boutique**](https://github.com/vanessa9373/portfolio/tree/main/eks-online-boutique) | 11 microservices on EKS 1.28 with ArgoCD GitOps + Trivy CVE scanning + Karpenter | EKS · ArgoCD · Karpenter · Trivy · Helm |
-| [**event-driven-orders**](https://github.com/vanessa9373/portfolio/tree/main/event-driven-orders) | Serverless order pipeline with two-layer idempotency (SQS FIFO + DynamoDB). $2.32/mo | Lambda · SQS FIFO · DynamoDB · Terraform |
-| [**nexashop-ecommerce**](https://github.com/vanessa9373/portfolio/tree/main/nexashop-ecommerce) | Polyglot persistence: DynamoDB + Aurora + ElastiCache Redis. $297/mo vs $1,800 on-prem | DynamoDB · Aurora · ElastiCache · SQS |
-| [**serverless-task-api**](https://github.com/vanessa9373/portfolio/tree/main/serverless-task-api) | Full CRUD REST API — Lambda + API Gateway + DynamoDB + Cognito JWT auth | Lambda · API Gateway · DynamoDB · Cognito |
-| [**aws-apac-forage**](https://github.com/vanessa9373/portfolio/tree/main/aws-apac-forage) | Full SA pre-sales simulation — proposal + TCO analysis + ADR for APAC retail client | Elastic Beanstalk · RDS · CloudFront · SA Design |
+> **How to read my work:** everything is labeled by where it comes from. 🟢 **Professional experience** is documented on my resume. 🟣 **Independent demonstration** is built by me, not a client engagement. 🟠 **Proposed solution** is a design only, with metrics as targets. ⚪ **Sample deliverable** is a template with fictional content.
 
-→ [All projects + architecture docs](https://github.com/vanessa9373/portfolio)
+## 🛠️ Technical competencies
 
----
+- **Cloud & architecture:** AWS · Well-Architected Framework · reference architectures · migration & modernization · requirements discovery · cost optimization · Microsoft Azure
+- **IaC & automation:** Terraform · CloudFormation · Ansible
+- **Containers & CI/CD:** Docker · Kubernetes · Amazon ECS / EKS · GitHub Actions · GitLab CI · Azure Pipelines · blue/green deployments
+- **Security & governance:** IAM · least-privilege design · KMS · AWS Organizations · SCPs · GuardDuty · SOC 2 · HIPAA
+- **Networking:** VPC design · Transit Gateway · VPN / Direct Connect · DNS · load balancing · REST API integration
+- **Observability & reliability:** CloudWatch · Prometheus · Grafana · Azure Monitor · centralized logging · autoscaling · high availability · disaster recovery (RTO/RPO)
 
-## Certifications
+## 🎓 Certifications & education
 
-| Certification | Status |
-|---|---|
-| AWS Certified Solutions Architect – Associate (SAA-C03) | ✅ Active |
-| AWS Certified Cloud Practitioner (CCP) | ✅ Active |
-| ITIL 4 Foundation | ✅ Active |
-| Linux Essentials (LPI) | ✅ Active |
-| AWS Solutions Architect – Professional (SAP-C02) | In Progress |
-| Certified Kubernetes Administrator (CKA) | Target |
-
----
-
-## Current Focus
-
-- AWS Solutions Architect Professional (SAP-C02)
-- Deepening expertise in multi-account governance, FinOps, and EKS security
-- Building Denvan Consulting's AWS consulting practice
-- AWS re/Start Program (Per Scholas Seattle, expected Aug 2026)
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Cloud Practitioner
+- B.S. Computer Science, Western Governors University (Jul 2026)
 
 ---
 
 <div align="center">
 
-**Open to SA/SE and Cloud Engineer opportunities** &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/vanessajen)
+**Open to Solutions Architect, AI Solutions Architect, Cloud Consultant and Forward Deployed Engineer roles**
+
+[LinkedIn](https://www.linkedin.com/in/dvasolutionarchitect) · [Email](mailto:cloudsolutions2026@gmail.com)
 
 </div>
