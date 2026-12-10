@@ -62,6 +62,7 @@ Quoted from my resume, with their original attribution.
 
 **Featured repositories**
 
+- [**portfolio-site**](https://github.com/vanessa9373/portfolio-site): source of my portfolio site, including the runnable Engineering Lab (RAG evaluation, guarded agent, claims triage API, AI gateway)
 - [**cloud-ai-architecture-portfolio**](https://github.com/vanessa9373/cloud-ai-architecture-portfolio): AWS architecture projects with Terraform, CI/CD and Kubernetes
 - [**stylefind-visual-search**](https://github.com/vanessa9373/stylefind-visual-search): visual product search API (locally tested prototype)
 - [**aws-serverless-order-processing**](https://github.com/vanessa9373/aws-serverless-order-processing): idempotent serverless order pipeline (deployment-ready, not deployed)
